@@ -1,0 +1,6 @@
+venv/
+logsentry/
+__pycache__/
+*.pyc
+*.swp
+.pytest_cache/
